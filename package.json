@@ -1,0 +1,15 @@
+{
+  "name": "pcb-correctness-checker",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "node init && npm run dev --workspace client",
+    "build": "node init && npm run build --workspace client",
+    "lint": "npm run lint --workspace client",
+    "typecheck": "npm run typecheck --workspace client"
+  }
+}

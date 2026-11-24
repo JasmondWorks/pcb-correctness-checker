@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" role="img" aria-label="A permanent test record showing the serial, operator, assembler, fixture and benchmark version">
+  <rect width="420" height="240" rx="16" fill="#f1f8fd"/>
+  <text x="24" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">4 · Keep the record</text>
+  <g transform="translate(24,44)">
+    <rect width="372" height="172" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="18" y="30" font-family="monospace" font-size="13" font-weight="700" fill="#0f172a">NF-SNSA-26-0011</text>
+    <rect x="276" y="16" width="80" height="20" rx="10" fill="#fef2f2"/>
+    <text x="316" y="31" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Failed</text>
+    <g font-family="system-ui, sans-serif" font-size="11" fill="#475569">
+      <text x="18" y="60">Operator</text><text x="130" y="60" fill="#0f172a">Grace Eze</text>
+      <text x="18" y="82">Assembled by</text><text x="130" y="82" fill="#0f172a">Ifeoma Nwosu</text>
+      <text x="18" y="104">Fixture</text><text x="130" y="104" fill="#0f172a">FIX-01 · bay A</text>
+      <text x="18" y="126">Benchmark</text><text x="130" y="126" fill="#0f172a">v3, published 25 Oct 2026</text>
+      <text x="18" y="148">Out of tolerance</text><text x="130" y="148" fill="#b91c1c">TP7 · 0.84 V (expected 1.25 V)</text>
+    </g>
+  </g>
+</svg>

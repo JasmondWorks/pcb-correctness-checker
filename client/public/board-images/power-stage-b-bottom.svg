@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="NF-PWR-B Rev B  bottom">
+<rect x="0" y="0" width="1000" height="700" rx="18" fill="#143a63"/>
+<g opacity="0.16" stroke="#d9f99d" stroke-width="2">
+<line x1="0" y1="0" x2="-700" y2="700"/>
+<line x1="46" y1="0" x2="-654" y2="700"/>
+<line x1="92" y1="0" x2="-608" y2="700"/>
+<line x1="138" y1="0" x2="-562" y2="700"/>
+<line x1="184" y1="0" x2="-516" y2="700"/>
+<line x1="230" y1="0" x2="-470" y2="700"/>
+<line x1="276" y1="0" x2="-424" y2="700"/>
+<line x1="322" y1="0" x2="-378" y2="700"/>
+<line x1="368" y1="0" x2="-332" y2="700"/>
+<line x1="414" y1="0" x2="-286" y2="700"/>
+<line x1="460" y1="0" x2="-240" y2="700"/>
+<line x1="506" y1="0" x2="-194" y2="700"/>
+<line x1="552" y1="0" x2="-148" y2="700"/>
+<line x1="598" y1="0" x2="-102" y2="700"/>
+<line x1="644" y1="0" x2="-56" y2="700"/>
+<line x1="690" y1="0" x2="-10" y2="700"/>
+<line x1="736" y1="0" x2="36" y2="700"/>
+<line x1="782" y1="0" x2="82" y2="700"/>
+<line x1="828" y1="0" x2="128" y2="700"/>
+<line x1="874" y1="0" x2="174" y2="700"/>
+<line x1="920" y1="0" x2="220" y2="700"/>
+<line x1="966" y1="0" x2="266" y2="700"/>
+<line x1="1012" y1="0" x2="312" y2="700"/>
+<line x1="1058" y1="0" x2="358" y2="700"/>
+<line x1="1104" y1="0" x2="404" y2="700"/>
+<line x1="1150" y1="0" x2="450" y2="700"/>
+<line x1="1196" y1="0" x2="496" y2="700"/>
+<line x1="1242" y1="0" x2="542" y2="700"/>
+<line x1="1288" y1="0" x2="588" y2="700"/>
+<line x1="1334" y1="0" x2="634" y2="700"/>
+<line x1="1380" y1="0" x2="680" y2="700"/>
+<line x1="1426" y1="0" x2="726" y2="700"/>
+<line x1="1472" y1="0" x2="772" y2="700"/>
+<line x1="1518" y1="0" x2="818" y2="700"/>
+<line x1="1564" y1="0" x2="864" y2="700"/>
+<line x1="1610" y1="0" x2="910" y2="700"/>
+<line x1="1656" y1="0" x2="956" y2="700"/>
+</g>
+<rect x="4" y="4" width="992" height="692" rx="16" fill="none" stroke="#e8f0f2" stroke-opacity="0.5" stroke-width="3"/>
+<circle cx="34" cy="34" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="966" cy="34" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="34" cy="666" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="966" cy="666" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<rect x="420" y="324" width="160" height="52" rx="4" fill="#111827" fill-opacity="0.45" stroke="#e8f0f2" stroke-opacity="0.75" stroke-width="2"/>
+<text x="500" y="354" text-anchor="middle" font-family="monospace" font-size="13" fill="#e8f0f2" fill-opacity="0.8">HEATSINK PAD</text>
+<circle cx="460" cy="308" r="11" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="460" cy="308" r="4" fill="#143a63"/>
+<text x="460" y="292" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="15" fill="#e8f0f2">TP12</text>
+<text x="984" y="686" text-anchor="end" font-family="monospace" font-size="15" fill="#e8f0f2" fill-opacity="0.85">NF-PWR-B Rev B  bottom</text>
+</svg>

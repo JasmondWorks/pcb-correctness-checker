@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" role="img" aria-label="Serial numbers exported as a CSV and sent to the fabricator, who marks a QR code on each board">
+  <rect width="420" height="240" rx="16" fill="#f1f8fd"/>
+  <g transform="translate(24,40)">
+    <rect width="140" height="160" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a">serials.csv</text>
+    <g font-family="monospace" font-size="10" fill="#475569">
+      <text x="14" y="48">NF-SNSA-26-0001</text>
+      <text x="14" y="66">NF-SNSA-26-0002</text>
+      <text x="14" y="84">NF-SNSA-26-0003</text>
+      <text x="14" y="102">NF-SNSA-26-0004</text>
+      <text x="14" y="120">NF-SNSA-26-0005</text>
+      <text x="14" y="140" fill="#94a3b8">… 18 rows</text>
+    </g>
+  </g>
+  <path d="M 178 120 L 232 120" stroke="#0c4a6e" stroke-width="3" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#0c4a6e"/></marker></defs>
+  <g transform="translate(248,52)">
+    <rect width="148" height="136" rx="10" fill="#0d5c3f"/>
+    <rect x="94" y="88" width="38" height="38" rx="3" fill="#e8f0f2"/>
+    <g fill="#0d5c3f">
+      <rect x="100" y="94" width="8" height="8"/><rect x="118" y="94" width="8" height="8"/>
+      <rect x="100" y="112" width="8" height="8"/><rect x="110" y="104" width="8" height="8"/>
+      <rect x="118" y="112" width="8" height="8"/>
+    </g>
+    <text x="16" y="28" font-family="monospace" font-size="10" fill="#e8f0f2">laser-marked</text>
+    <text x="16" y="46" font-family="monospace" font-size="10" fill="#e8f0f2">on every board</text>
+  </g>
+  <text x="24" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">1 · Issue serials</text>
+</svg>

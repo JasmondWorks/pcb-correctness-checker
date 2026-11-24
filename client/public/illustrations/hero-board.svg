@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-label="An assembled board on the 2D board view, with test point markers and a readings panel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f3fb"/><stop offset="1" stop-color="#f7fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="560" rx="24" fill="url(#bg)"/>
+
+  <!-- board -->
+  <g transform="translate(40,70)">
+    <rect width="520" height="390" rx="18" fill="#0d5c3f"/>
+    <g opacity="0.16" stroke="#d9f99d" stroke-width="2">
+      <line x1="0" y1="80" x2="520" y2="80"/><line x1="0" y1="190" x2="520" y2="190"/><line x1="0" y1="300" x2="520" y2="300"/>
+      <line x1="130" y1="0" x2="130" y2="390"/><line x1="300" y1="0" x2="300" y2="390"/><line x1="430" y1="0" x2="430" y2="390"/>
+    </g>
+    <rect x="150" y="120" width="170" height="90" rx="6" fill="#111827" fill-opacity="0.5" stroke="#e8f0f2" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="235" y="172" text-anchor="middle" font-family="monospace" font-size="16" fill="#e8f0f2">U1 MCU</text>
+    <rect x="370" y="60" width="100" height="56" rx="6" fill="#111827" fill-opacity="0.5" stroke="#e8f0f2" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="420" y="94" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8f0f2">U2 REG</text>
+    <rect x="120" y="290" width="200" height="54" rx="6" fill="#111827" fill-opacity="0.5" stroke="#e8f0f2" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="220" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8f0f2">J1 SENSORS</text>
+
+    <!-- test point markers -->
+    <g font-family="monospace" font-size="13" font-weight="bold">
+      <g><circle cx="70" cy="70" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="70" y="48" text-anchor="middle" fill="#e8f0f2">TP1</text></g>
+      <g><circle cx="170" cy="48" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="170" y="28" text-anchor="middle" fill="#e8f0f2">TP2</text></g>
+      <g><circle cx="300" cy="62" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="300" y="40" text-anchor="middle" fill="#e8f0f2">TP3</text></g>
+      <g><circle cx="430" cy="150" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="430" y="130" text-anchor="middle" fill="#e8f0f2">TP5</text></g>
+      <g><circle cx="470" cy="250" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="470" y="230" text-anchor="middle" fill="#e8f0f2">TP6</text></g>
+      <g><circle cx="330" cy="235" r="15" fill="#dc2626" stroke="#fff" stroke-width="3"/><text x="330" y="212" text-anchor="middle" fill="#fecaca">TP7</text></g>
+      <g><circle cx="200" cy="245" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="200" y="225" text-anchor="middle" fill="#e8f0f2">TP9</text></g>
+      <g><circle cx="90" cy="200" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="90" y="180" text-anchor="middle" fill="#e8f0f2">TP10</text></g>
+      <g><circle cx="110" cy="340" r="11" fill="#94a3b8" stroke="#fff" stroke-width="3"/><text x="110" y="320" text-anchor="middle" fill="#e8f0f2">TP11</text></g>
+    </g>
+  </g>
+
+  <!-- readings panel -->
+  <g transform="translate(590,70)">
+    <rect width="250" height="390" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="20" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Readings</text>
+    <text x="20" y="54" font-family="system-ui, sans-serif" font-size="11" fill="#64748b">Benchmark v3 · FIX-01</text>
+    <g font-family="monospace" font-size="12">
+      <g transform="translate(0,76)">
+        <rect x="14" y="0" width="222" height="40" rx="8" fill="#f0fdf4"/>
+        <text x="26" y="17" font-weight="bold" fill="#0f172a">TP1  5 V input rail</text>
+        <text x="26" y="32" fill="#15803d">4.98 V  ·  in tolerance</text>
+      </g>
+      <g transform="translate(0,124)">
+        <rect x="14" y="0" width="222" height="40" rx="8" fill="#f0fdf4"/>
+        <text x="26" y="17" font-weight="bold" fill="#0f172a">TP2  3V3 rail</text>
+        <text x="26" y="32" fill="#15803d">3.31 V  ·  in tolerance</text>
+      </g>
+      <g transform="translate(0,172)">
+        <rect x="14" y="0" width="222" height="40" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+        <text x="26" y="17" font-weight="bold" fill="#0f172a">TP7  Thermistor divider</text>
+        <text x="26" y="32" fill="#b91c1c">0.84 V  ·  expected 1.25 V</text>
+      </g>
+      <g transform="translate(0,220)">
+        <rect x="14" y="0" width="222" height="40" rx="8" fill="#f0fdf4"/>
+        <text x="26" y="17" font-weight="bold" fill="#0f172a">TP8  RTC crystal</text>
+        <text x="26" y="32" fill="#15803d">32.77 kHz  ·  in tolerance</text>
+      </g>
+      <g transform="translate(0,268)">
+        <rect x="14" y="0" width="222" height="40" rx="8" fill="#f0fdf4"/>
+        <text x="26" y="17" font-weight="bold" fill="#0f172a">TP10 Reset line</text>
+        <text x="26" y="32" fill="#15803d">high  ·  in tolerance</text>
+      </g>
+      <g transform="translate(0,316)">
+        <rect x="14" y="0" width="222" height="40" rx="8" fill="#f1f5f9"/>
+        <text x="26" y="17" font-weight="bold" fill="#0f172a">TP11 Boot select</text>
+        <text x="26" y="32" fill="#64748b">waiting…</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="40" y="44" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">NF-SNSA-26-0011 · Sense Hub A Rev C</text>
+  <text x="40" y="518" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Green marker: inside tolerance. Red: outside. Grey: not measured yet.</text>
+</svg>

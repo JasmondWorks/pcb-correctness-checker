@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Brand -> utilities: bg-brand-primary, text-brand-accent, ... */
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primaryLight: var(--brand-primaryLight);
+  --color-brand-primaryVeryLight: var(--brand-primaryVeryLight);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-line: var(--brand-line);
+
+  /* Test result states — the only colours allowed to mean pass/fail */
+  --color-state-pass: var(--state-pass);
+  --color-state-passSoft: var(--state-passSoft);
+  --color-state-fail: var(--state-fail);
+  --color-state-failSoft: var(--state-failSoft);
+  --color-state-warn: var(--state-warn);
+  --color-state-warnSoft: var(--state-warnSoft);
+  --color-state-pending: var(--state-pending);
+  --color-state-pendingSoft: var(--state-pendingSoft);
+
+  /* Semantic tokens the primitives consume */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  /* Brand core — HSL so lightness can be nudged without re-picking a colour */
+  --brand-bg: hsl(210, 20%, 98%);
+  --brand-primary: hsl(201, 96%, 23%);
+  --brand-primaryLight: hsl(199, 89%, 36%);
+  --brand-primaryVeryLight: hsl(201, 94%, 94%);
+  --brand-secondary: hsl(39, 92%, 50%);
+  --brand-accent: hsl(173, 80%, 36%);
+  --brand-muted: hsl(215, 16%, 47%);
+  --brand-ink: hsl(215, 32%, 12%);
+  --brand-surface: hsl(0, 0%, 100%);
+  --brand-line: hsl(214, 32%, 91%);
+
+  --state-pass: hsl(142, 71%, 35%);
+  --state-passSoft: hsl(141, 79%, 95%);
+  --state-fail: hsl(0, 72%, 46%);
+  --state-failSoft: hsl(0, 86%, 97%);
+  --state-warn: hsl(32, 95%, 44%);
+  --state-warnSoft: hsl(48, 96%, 94%);
+  --state-pending: hsl(215, 16%, 55%);
+  --state-pendingSoft: hsl(210, 20%, 96%);
+
+  /* Semantic tokens point at brand, so rebranding is a one-line change */
+  --primary: var(--brand-primary);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: var(--brand-secondary);
+  --accent: var(--brand-accent);
+  --muted: hsl(210, 20%, 96%);
+  --muted-foreground: var(--brand-muted);
+  --ring: var(--brand-primaryLight);
+
+  --background: var(--brand-bg);
+  --foreground: var(--brand-ink);
+  --card: var(--brand-surface);
+  --border: var(--brand-line);
+  --input: var(--brand-line);
+  --destructive: var(--state-fail);
+
+  --radius: 0.75rem;
+}
+
+.dark {
+  --brand-bg: hsl(215, 32%, 9%);
+  --brand-surface: hsl(215, 28%, 13%);
+  --brand-line: hsl(215, 20%, 24%);
+  --brand-ink: hsl(210, 40%, 98%);
+  --brand-primary: hsl(199, 89%, 48%);
+  --brand-primaryLight: hsl(199, 95%, 64%);
+  --brand-primaryVeryLight: hsl(201, 50%, 20%);
+  --brand-muted: hsl(215, 20%, 65%);
+
+  --state-passSoft: hsl(142, 40%, 16%);
+  --state-failSoft: hsl(0, 40%, 18%);
+  --state-warnSoft: hsl(32, 45%, 17%);
+  --state-pendingSoft: hsl(215, 20%, 20%);
+
+  --muted: hsl(215, 24%, 18%);
+  --primary-foreground: hsl(215, 32%, 9%);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Board view: markers should not blur when the SVG is scaled up */
+.board-marker {
+  vector-effect: non-scaling-stroke;
+}

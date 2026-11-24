@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550" role="img" aria-label="NF-SNS-A Rev C  bottom">
+<rect x="0" y="0" width="800" height="550" rx="18" fill="#0d5c3f"/>
+<g opacity="0.16" stroke="#d9f99d" stroke-width="2">
+<line x1="0" y1="0" x2="-550" y2="550"/>
+<line x1="46" y1="0" x2="-504" y2="550"/>
+<line x1="92" y1="0" x2="-458" y2="550"/>
+<line x1="138" y1="0" x2="-412" y2="550"/>
+<line x1="184" y1="0" x2="-366" y2="550"/>
+<line x1="230" y1="0" x2="-320" y2="550"/>
+<line x1="276" y1="0" x2="-274" y2="550"/>
+<line x1="322" y1="0" x2="-228" y2="550"/>
+<line x1="368" y1="0" x2="-182" y2="550"/>
+<line x1="414" y1="0" x2="-136" y2="550"/>
+<line x1="460" y1="0" x2="-90" y2="550"/>
+<line x1="506" y1="0" x2="-44" y2="550"/>
+<line x1="552" y1="0" x2="2" y2="550"/>
+<line x1="598" y1="0" x2="48" y2="550"/>
+<line x1="644" y1="0" x2="94" y2="550"/>
+<line x1="690" y1="0" x2="140" y2="550"/>
+<line x1="736" y1="0" x2="186" y2="550"/>
+<line x1="782" y1="0" x2="232" y2="550"/>
+<line x1="828" y1="0" x2="278" y2="550"/>
+<line x1="874" y1="0" x2="324" y2="550"/>
+<line x1="920" y1="0" x2="370" y2="550"/>
+<line x1="966" y1="0" x2="416" y2="550"/>
+<line x1="1012" y1="0" x2="462" y2="550"/>
+<line x1="1058" y1="0" x2="508" y2="550"/>
+<line x1="1104" y1="0" x2="554" y2="550"/>
+<line x1="1150" y1="0" x2="600" y2="550"/>
+<line x1="1196" y1="0" x2="646" y2="550"/>
+<line x1="1242" y1="0" x2="692" y2="550"/>
+<line x1="1288" y1="0" x2="738" y2="550"/>
+<line x1="1334" y1="0" x2="784" y2="550"/>
+</g>
+<rect x="4" y="4" width="792" height="542" rx="16" fill="none" stroke="#e8f0f2" stroke-opacity="0.5" stroke-width="3"/>
+<circle cx="34" cy="34" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="766" cy="34" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="34" cy="516" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="766" cy="516" r="13" fill="#0b1b14" stroke="#cbd5e1" stroke-width="4"/>
+<rect x="330" y="251" width="140" height="48" rx="4" fill="#111827" fill-opacity="0.45" stroke="#e8f0f2" stroke-opacity="0.75" stroke-width="2"/>
+<text x="400" y="279" text-anchor="middle" font-family="monospace" font-size="13" fill="#e8f0f2" fill-opacity="0.8">GND PLANE</text>
+<circle cx="304" cy="220" r="11" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="304" cy="220" r="4" fill="#0d5c3f"/>
+<text x="304" y="204" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="15" fill="#e8f0f2">TP12</text>
+<text x="784" y="536" text-anchor="end" font-family="monospace" font-size="15" fill="#e8f0f2" fill-opacity="0.85">NF-SNS-A Rev C  bottom</text>
+</svg>

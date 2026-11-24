@@ -1,0 +1,9 @@
+{
+  "name": "@pcb/server",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Express + Prisma + PostgreSQL API and the WebSocket ingest for test fixtures. Not implemented yet.",
+  "scripts": {
+    "dev": "node init && echo \"server/ is not implemented yet \u2014 the client runs on mock data\" && exit 0"
+  }
+}

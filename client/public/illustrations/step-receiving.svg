@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" role="img" aria-label="Scanning boards at receiving, with matched, missing and unexpected serials flagged">
+  <rect width="420" height="240" rx="16" fill="#f1f8fd"/>
+  <text x="24" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">2 · Check what arrived</text>
+  <g transform="translate(24,44)">
+    <rect width="372" height="172" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <g font-family="monospace" font-size="11">
+      <g transform="translate(16,34)">
+        <circle cx="6" cy="-4" r="6" fill="#16a34a"/><text x="22" y="0" fill="#0f172a">NF-SNSA-26-0001</text>
+        <text x="200" y="0" fill="#15803d">matched</text>
+      </g>
+      <g transform="translate(16,66)">
+        <circle cx="6" cy="-4" r="6" fill="#16a34a"/><text x="22" y="0" fill="#0f172a">NF-SNSA-26-0002</text>
+        <text x="200" y="0" fill="#15803d">matched</text>
+      </g>
+      <g transform="translate(16,98)">
+        <circle cx="6" cy="-4" r="6" fill="#dc2626"/><text x="22" y="0" fill="#0f172a">NF-SNSA-26-0013</text>
+        <text x="200" y="0" fill="#b91c1c">never arrived</text>
+      </g>
+      <g transform="translate(16,130)">
+        <circle cx="6" cy="-4" r="6" fill="#ea8a04"/><text x="22" y="0" fill="#0f172a">NF-SNSA-26-0099</text>
+        <text x="200" y="0" fill="#b45309">not on your list</text>
+      </g>
+    </g>
+  </g>
+</svg>
